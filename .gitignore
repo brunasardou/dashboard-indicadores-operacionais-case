@@ -1,0 +1,5 @@
+# Power BI
+powerbi/*.pbix
+
+# Arquivo específico de KPIs
+docs/kpis.md
